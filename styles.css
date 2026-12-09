@@ -126,13 +126,13 @@ h1, h2, h3 { font-family: var(--f-titulo); font-weight: 400; letter-spacing: 2px
 .banda h2 { font-size: 76px; line-height: 1; margin-bottom: 28px; }
 .banda h2 .garabato { font-size: 30px; color: var(--rojo); display: inline; }
 .banda__dibujo {
-  margin-bottom: 16px; height: 420px; overflow: hidden;
+  margin-bottom: 16px; height: 420px; overflow: hidden; padding: 24px;
   display: flex; align-items: center; justify-content: center;
   background-image: var(--puntos); background-size: 11px 11px;
 }
 .banda__dibujo img {
-  width: 100%; max-width: 900px; height: 100%;
-  object-fit: cover; object-position: center 58%; mix-blend-mode: multiply;
+  width: 100%; max-width: 1000px; height: 100%;
+  object-fit: contain;
 }
 .integrantes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
 .vineta {
