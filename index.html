@@ -1,161 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biblioteca Club</title>
-    <link rel="icon" href="images/logo.jpeg" type="image/jpeg">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca Club · POV, el primer disco</title>
+  <meta name="description" content="Biblioteca Club presenta POV, su primer disco. Surf rock, indie y pop dibujado a mano. Escuchalo en Spotify y YouTube.">
+  <meta property="og:title" content="Biblioteca Club · POV">
+  <meta property="og:description" content="¡Salió POV! El primer disco de Biblioteca Club.">
+  <meta property="og:image" content="img/og-portada.jpg">
+  <meta property="og:type" content="music.album">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="img/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        
-      <nav class="navbar navbar-expand-lg navbar-light bg-transparent fixed-top">
-        <a class="navbar-brand" href="#">
-            <img src="images/logo.jpeg" alt="Logo" class="logo rounded-circle">
-        </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="#inicio">Inicio</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#sobre-nosotros">Sobre Nosotros</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#integrantes">Integrantes</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#contacto">Contacto</a>
-                </li>
-            </ul>
-            <div class="navbar-social">
-                <a href="https://www.instagram.com/biblioteca.club.band/"><i class="fab fa-instagram"></i></a>
-                <a href="https://open.spotify.com/intl-es/artist/3vIjQtGUcpL7I74N2PhkLX"><i class="fab fa-spotify"></i></a>
-                <a href="https://music.youtube.com/watch?v=qY5xg4oLgHA"><i class="fab fa-youtube"></i></a>
-            </div>
+
+  <a class="saltar" href="#inicio">Saltar al contenido</a>
+
+  <div class="marquesina" aria-hidden="true">
+    <div class="marquesina__pista">
+      <span>POV YA DISPONIBLE</span><i>✶</i><span>BIBLIOTECA CLUB</span><i>✶</i><span>PRIMER DISCO</span><i>✶</i><span>7 TEMAS</span><i>✶</i>
+      <span>POV YA DISPONIBLE</span><i>✶</i><span>BIBLIOTECA CLUB</span><i>✶</i><span>PRIMER DISCO</span><i>✶</i><span>7 TEMAS</span><i>✶</i>
+    </div>
+  </div>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="logo" href="#inicio">BIBLIOTECA CLUB</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#disco">EL DISCO</a>
+        <a href="#banda">LA BANDA</a>
+        <a href="#contacto" class="nav__oscuro">CONTACTO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="contenedor hero">
+      <div class="panel hero__ojo">
+        <img src="img/promo-ojo.jpg" alt="Biblioteca Club presenta POV: un ojo gigante forma la O" width="1280" height="1024">
+        <p class="sello late">¡NUEVO!</p>
+      </div>
+      <div class="hero__lado">
+        <div class="panel panel--rojo hero__titulo">
+          <h1>¡SALIÓ POV!</h1>
         </div>
-    </nav>
-    
-        <div class="video-container">
-            <video autoplay muted loop id="bg-video">
-                <source src="video/video.mp4" type="video/mp4">
-            </video>
-            <div class="video-overlay">
-                <h1>Biblioteca Club</h1>
-                <h6>animate a conocernos</h6>
-            </div>
+        <div class="panel hero__info">
+          <p>El primer disco de Biblioteca Club. Surf rock, indie y pop, dibujado a mano.</p>
+          <div class="botones">
+            <a class="boton boton--negro" href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">ESCUCHAR EN SPOTIFY</a>
+            <a class="boton" href="https://youtube.com/playlist?list=OLAK5uy_mYjERClvbajTikTBpcqFbvXuscZU2D-wg" target="_blank" rel="noopener">YOUTUBE</a>
+          </div>
         </div>
-    </header>
-    <section id="inicio">
-        <h2>Inicio</h2>
-        <p>Biblioteca Club es una banda formada en 2023, integrada por tres talentosos músicos que exploran los matices del surf rock, indie y pop. En su corta pero impactante trayectoria, han lanzado su primer sencillo titulado "Acelerador", el cual ya está disponible en Spotify tanto en su versión de canción como en su versión con video oficial en YouTube.</p>
-    </section>
-    <section id="sobre-nosotros">
-        <h2>Sobre Nosotros</h2>
-        <p>Biblioteca Club está en proceso de creación de su primer EP, titulado "???" (nombre aún no revelado). Con este proyecto, la banda busca capturar y describir sentimientos, momentos y personas a través de su música.</p>
-    </section>
-    <section id="integrantes">
-        <section>
-            <h2>La Banda</h2>
-            <div class="cards">
-              <div class="card">
-                <div class="card-img-wrapper">
-                  <img src="images/emma.jpg" alt="Joss Anderson">
-                </div>
-                <div class="card-content-wrapper">
-                  <a href="#" class="card-content">
-                    <h3>Emmanuel Humbert</h3>
-                    <p>Bajo y Coros</p>
-                    <div>
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
-                      </svg>
-                    </div>
-          
-                  </a>
-                </div>
-              </div>
-              <div class="card">
-                <div class="card-img-wrapper">
-                  <img src="images/yuze.jpg" alt="James Newton">
-                </div>
-                <div class="card-content-wrapper">
-                  <a href="#" class="card-content">
-                    <h3>Enzo "Yuze" Aldaya</h3>
-                    <p>Guitarra y Voz</p>
-                    <div>
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
-                      </svg>
-                    </div>
-          
-                  </a>
-                </div>
-              </div>
-              <div class="card">
-                <div class="card-img-wrapper">
-                  <img src="images/benja.jpg" alt="Oliver Jones">
-                </div>
-                <div class="card-content-wrapper">
-                  <a href="#" class="card-content">
-                    <h3>Benjamín Fernandez</h3>
-                    <p>Batería y Coros</p>
-                    <div>
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
-                      </svg>
-                    </div>
-          
-                  </a>
-                </div>
-              </div>
-                </div>
-              </div>
-            </div>
-          </section>
+      </div>
     </section>
 
-    <section class="contacto" id="contacto">
-                <h3>Contacto:</h3>
-                <div class="col">
-                  <a href="mailto:Bibliotecaclub030@gmail.com" class="social-btn">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                  <a href="https://www.instagram.com/biblioteca.club.band/" target="_blank" class="social-btn">
-                      <i class="fab fa-instagram"></i>
-                  </a>
-                  <a href="https://wa.me/+542634952393" target="_blank" class="social-btn">
-                      <i class="fab fa-whatsapp"></i>
-                  </a>
-                  <a href="https://www.tiktok.com/@biblioteca.club6?_t=8pGBwrd8kiL&_r=1" target="_blank" class="social-btn">
-                      <i class="fab fa-tiktok"></i>
-                  </a>
-                  <a href="https://open.spotify.com/intl-es/artist/3vIjQtGUcpL7I74N2PhkLX" target="_blank" class="social-btn">
-                      <i class="fab fa-spotify"></i>
-                  </a>
-                  <a href="https://music.youtube.com/watch?v=qY5xg4oLgHA" target="_blank" class="social-btn">
-                      <i class="fab fa-youtube"></i>
-                  </a>
-                  <p>Belén Humbert- 2024 todos los derechos reservados</p>
-              </div>
-              
-            </div>
+    <section id="disco" class="disco">
+      <div class="contenedor disco__fila">
+        <div class="disco__tapa">
+          <div class="tapa">
+            <img src="img/portada.jpg" alt="Portada de POV: la banda dibujada en birome tocando" width="853" height="1280" loading="lazy">
+          </div>
+          <svg class="vinilo gira" aria-hidden="true" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#E0301E" stroke="#fff" stroke-width="3"/><circle cx="60" cy="60" r="18" fill="#111"/><path d="M60 14a46 46 0 0 1 40 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
         </div>
+        <div class="disco__temas">
+          <p class="garabato">lado A + lado B</p>
+          <h2>LOS TEMAS</h2>
+          <ol class="temas">
+            <li><span>01</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">IMÁN DE ANÉCDOTAS</a></li>
+            <li><span>02</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">MARTES</a></li>
+            <li><span>03</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">DIFERENTE</a></li>
+            <li><span>04</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">RADAR</a></li>
+            <li><span>05</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">PERDEDOR</a></li>
+            <li><span>06</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">VIEJO STANLI</a></li>
+            <li><span>07</span><a href="https://open.spotify.com/album/0E8oMAmyu3g56ruHNNgCBv" target="_blank" rel="noopener">MI SINCERA REACCIÓN</a></li>
+          </ol>
+          <iframe class="reproductor" title="Reproductor de POV en Spotify" src="https://open.spotify.com/embed/album/0E8oMAmyu3g56ruHNNgCBv?utm_source=generator&amp;theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
     </section>
-    <script src="app.js"></script>
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script src="scripts.js"></script>
+
+    <section id="banda" class="contenedor banda">
+      <h2>LA BANDA <span class="garabato">(ahora somos 4)</span></h2>
+      <div class="panel banda__dibujo">
+        <img class="corre" src="img/ilustra-color.jpg" alt="Los cuatro integrantes dibujados a color, corriendo en fila" width="1280" height="960" loading="lazy">
+      </div>
+      <div class="integrantes">
+        <article class="vineta">
+          <p class="globo">¡voz y guitarra!</p>
+          <h3>ENZO "YUZE" ARAYA</h3>
+        </article>
+        <article class="vineta vineta--roja">
+          <p class="globo">¡guitarra y coros!</p>
+          <h3>BRUNO SIMINELAKIS</h3>
+        </article>
+        <article class="vineta vineta--negra">
+          <p class="globo">¡bajo y coros!</p>
+          <h3>EMMANUEL HUMBERT</h3>
+        </article>
+        <article class="vineta vineta--puntos">
+          <p class="globo">¡batería!</p>
+          <h3>FEDERICO CABRERA</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="contenedor contacto__fila">
+        <div class="contacto__texto">
+          <h2>¡ESCRIBINOS!</h2>
+          <p>Shows, prensa, colaboraciones o mensajes de amor. Todo suma.</p>
+        </div>
+        <div class="redes">
+          <a href="https://open.spotify.com/artist/3vIjQtGUcpL7I74N2PhkLX" target="_blank" rel="noopener">SPOTIFY</a>
+          <a href="https://youtube.com/channel/UCLeiNPHGeonr8ys_47HMn9A" target="_blank" rel="noopener">YOUTUBE</a>
+          <a href="https://www.instagram.com/biblioteca.club.band/" target="_blank" rel="noopener">INSTAGRAM</a>
+          <a href="https://www.tiktok.com/@biblioteca.club6" target="_blank" rel="noopener">TIKTOK</a>
+          <a href="https://wa.me/542634952393" target="_blank" rel="noopener" class="redes__roja">WHATSAPP</a>
+          <a href="mailto:Bibliotecaclub030@gmail.com">MAIL</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <span>BIBLIOTECA CLUB © 2026</span>
+      <span>fotocopiado con amor por Belén Humbert</span>
+    </div>
+  </footer>
+
 </body>
 </html>
